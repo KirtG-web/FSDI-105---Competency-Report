@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services | Tail-Wagon Pet Salon</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="bg-light">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary py-2">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-5" href="index.html">🐾 Tail-Wagon</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto small-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Services -->
+    <div class="container py-5">
+        <h2 class="fw-bold mb-4 text-center text-primary">Manage Pet Services</h2>
+
+        <form id="serviceForm" class="mb-4 shadow p-4 bg-white rounded">
+            <div class="mb-3">
+                <label for="serviceName" class="form-label fw-semibold">Service Name</label>
+                <input type="text" id="serviceName" class="form-control" placeholder="e.g., Grooming">
+            </div>
+
+            <div class="mb-3">
+                <label for="servicePrice" class="form-label fw-semibold">Price ($)</label>
+                <input type="number" id="servicePrice" class="form-control" placeholder="e.g., 25">
+            </div>
+
+            <div class="mb-3">
+                <label for="serviceDesc" class="form-label fw-semibold">Description</label>
+                <textarea id="serviceDesc" class="form-control" rows="2" placeholder="Brief description"></textarea>
+            </div>
+
+            <div class="d-flex gap-2 justify-content-center">
+                <button type="button" id="saveBtn" class="btn btn-primary">Save</button>
+                <button type="button" id="loadBtn" class="btn btn-secondary">Load</button>
+                <button type="button" id="clearBtn" class="btn btn-danger">Clear</button>
+            </div>
+        </form>
+
+        <div class="border-top pt-3 text-center">
+            <h5>Saved Service:</h5>
+            <div id="result" class="text-muted mt-2"></div>
+        </div>
+    </div>
+
+    <footer class="bg-primary text-white text-center py-2">
+        <p class="mb-0">&copy; 2025 Tail-Wagon Pet Salon | All Rights Reserved</p>
+    </footer>
+
+    <script src="services.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
